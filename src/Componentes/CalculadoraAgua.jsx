@@ -25,7 +25,7 @@ function CalculadoraAgua(){
   
           <div className="titulo"></div>
           <img src = {fotoAgua1}  className="imgAgua"/>
-          <p className="descricao">Hidrate-se! Descruba sua quantidade de água diária ideal.</p>
+          <p className="descricao">Hidrate-se! Descubra sua quantidade de água diária ideal.</p>
           
           <div className = "calculoAgua">
                 <input type='number' placeholder='insira seu peso' value={peso} onChange = {(e) => setPeso(e.target.value)}/> 
